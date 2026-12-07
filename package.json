@@ -33,7 +33,7 @@
   },
   "devDependencies": {
     "dotenv": "18.0.10",
-    "prettier": "3.10.1",
+    "prettier": "3.10.2",
     "web-ext": "10.8.0",
     "wxt": "0.21.5"
   },
