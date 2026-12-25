@@ -6,5 +6,10 @@
   "outputDirectory": "preview-dist",
   "redirects": [
     { "source": "/", "destination": "/preview/", "permanent": false }
-  ]
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "dependabot/**": false
+    }
+  }
 }
